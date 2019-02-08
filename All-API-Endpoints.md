@@ -28,7 +28,7 @@
 - [`GET` /blackcards/rejectPack2/]
 - [`GET` /blackcards/canadian/]
   
-### Black Card response Information
+### Black Card Response Information
 
 When queried by the URL endpoints above, a set of cards will be returned in the response body in JSON format as an array of JSON objects. Each object in the array includes the following information:
 
